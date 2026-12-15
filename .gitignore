@@ -1,0 +1,10 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+.lib/
+renv/library/
+renv/staging/
+.DS_Store
+Rplots.pdf
